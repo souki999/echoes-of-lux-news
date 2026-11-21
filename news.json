@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "id": "update-1.3",
+      "date": "2026-11-22",
+      "kind": "update",
+      "title_ja": "1.3 アップデートのお知らせ",
+      "title_en": "Version 1.3 Update",
+      "body_ja": "遊んでくれてありがとう！1.3 では、こんなことが変わりました。\n\n■ ランキング\n・総合グローリーのランキングができました。「世界」と「国」のタブで、自分の順位が見られます。\n・ホームの総合グローリーの右にある、トロフィーのボタンから開けます。\n・プレイヤーをタップすると、なまえの通報や非表示ができます。\n・遊ぶ人が少ないあいだは、AI のライバル（「AI」の札つき）もランキングに入ります。\n\n■ 攻撃エフェクト\n・すべてのキャラの攻撃とウルトのエフェクトを、新しく作りなおしました。\n・倒されたときのリプレイにも、新しいエフェクトが出ます。\n\n■ キャラ\n・リラとジンの顔を描きなおしました。\n\n■ カメラ\n・試合のカメラを少し近くしました。\n・設定の「操作」にある「カメラの距離」で変えられます。\n\n■ そのほか\n・バトロワのリプレイが、最後まで流れるようにしました。\n・ランキングについて、プライバシーポリシーを更新しました。設定から読めます。\n\nこれからも、よろしくお願いします！",
+      "body_en": "Thanks for playing! Here's what's new in 1.3.\n\n■ Ranking\n- New Total Glory ranking! Check your rank in the Global and Country tabs.\n- Open it with the trophy button next to your Total Glory on the home screen.\n- Tap a player to report their name or hide them.\n- While there are few players, AI rivals (marked \"AI\") also appear in the ranking.\n\n■ Attack effects\n- Every hero's attacks and Ult have brand-new effects.\n- The replay when you're defeated shows the new effects, too.\n\n■ Heroes\n- Lyra and Zinn have refreshed faces.\n\n■ Camera\n- The battle camera is now a little closer.\n- Change it with Camera Distance in Settings > Controls.\n\n■ Other changes\n- Battle royale replays now play all the way to the end.\n- The Privacy Policy has been updated for the ranking. You can read it in Settings.\n\nThanks for playing Echoes of LUX!",
+      "until": "",
+      "since": "1.3",
+      "before": "",
+      "store": false
+    },
+    {
+      "id": "available-1.3",
+      "date": "2026-11-22",
+      "kind": "update",
+      "title_ja": "新しいバージョン 1.3 が出ました",
+      "title_en": "Version 1.3 is out",
+      "body_ja": "新しいバージョン 1.3 が出ました！\n\n総合グローリーのランキング、新しい攻撃エフェクト、カメラの距離の設定などが入っています。\n下のボタンから App Store を開いて、アップデートしてね。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度見てみてね。",
+      "body_en": "Version 1.3 is out!\n\nIt brings the Total Glory ranking, brand-new attack effects, Camera Distance and more.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
+      "until": "",
+      "since": "",
+      "before": "1.3",
+      "store": true
+    },
+    {
       "id": "update-1.2",
       "date": "2026-11-13",
       "kind": "update",
@@ -12,19 +38,6 @@
       "since": "1.2",
       "before": "",
       "store": false
-    },
-    {
-      "id": "available-1.2",
-      "date": "2026-11-13",
-      "kind": "update",
-      "title_ja": "新しいバージョン 1.2 が出ました",
-      "title_en": "Version 1.2 is out",
-      "body_ja": "新しいバージョン 1.2 が出ました！\n\n技の「異式」、ムーンストーン、新しい試合のボタンなどが入っています。\n下のボタンから App Store を開いて、アップデートしてね。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度見てみてね。",
-      "body_en": "Version 1.2 is out!\n\nIt brings Alter skills, Moonstones, new battle buttons and more.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
-      "until": "",
-      "since": "",
-      "before": "1.2",
-      "store": true
     },
     {
       "id": "welcome",
