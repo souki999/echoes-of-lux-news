@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "id": "update-1.3.1",
+      "date": "2026-11-24",
+      "kind": "update",
+      "title_ja": "1.3.1 アップデートのお知らせ",
+      "title_en": "Version 1.3.1 Update",
+      "body_ja": "遊んでくれてありがとう！1.3.1 では、こんなことが変わりました。\n\n■ ログインボーナス\n・毎日ゲームを開くと、ごほうびがもらえるようになりました。\n・ホームに来たときに出る画面で「受け取る」を押してね。\n・1日休んでも、続きの日からもらえます。\n\n■ そのほか\n・ランキングの「国」で、アイルランドの名前が出るようにしました。\n\nこれからも、よろしくお願いします！",
+      "body_en": "Thanks for playing! Here's what's new in 1.3.1.\n\n■ Daily Login Bonus\n- Open the game each day to get a reward.\n- Tap \"Claim\" on the screen that appears on the home screen.\n- Miss a day? You'll pick up where you left off.\n\n■ Other changes\n- The Country ranking now shows Ireland's name.\n\nThanks for playing Echoes of LUX!",
+      "until": "",
+      "since": "1.3.1",
+      "before": "",
+      "store": false
+    },
+    {
+      "id": "available-1.3.1",
+      "date": "2026-11-24",
+      "kind": "update",
+      "title_ja": "新しいバージョン 1.3.1 が出ました",
+      "title_en": "Version 1.3.1 is out",
+      "body_ja": "新しいバージョン 1.3.1 が出ました！\n\n毎日ごほうびがもらえる、ログインボーナスが入っています。\n下のボタンから App Store を開いて、アップデートしてね。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度見てみてね。",
+      "body_en": "Version 1.3.1 is out!\n\nIt brings a Daily Login Bonus, with a reward every day.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
+      "until": "",
+      "since": "",
+      "before": "1.3.1",
+      "store": true
+    },
+    {
       "id": "update-1.3",
       "date": "2026-11-22",
       "kind": "update",
@@ -12,19 +38,6 @@
       "since": "1.3",
       "before": "",
       "store": false
-    },
-    {
-      "id": "available-1.3",
-      "date": "2026-11-22",
-      "kind": "update",
-      "title_ja": "新しいバージョン 1.3 が出ました",
-      "title_en": "Version 1.3 is out",
-      "body_ja": "新しいバージョン 1.3 が出ました！\n\n総合グローリーのランキング、新しい攻撃エフェクト、カメラの距離の設定などが入っています。\n下のボタンから App Store を開いて、アップデートしてね。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度見てみてね。",
-      "body_en": "Version 1.3 is out!\n\nIt brings the Total Glory ranking, brand-new attack effects, Camera Distance and more.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
-      "until": "",
-      "since": "",
-      "before": "1.3",
-      "store": true
     },
     {
       "id": "update-1.2",
