@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "id": "update-1.4",
+      "date": "2026-11-27",
+      "kind": "update",
+      "title_ja": "1.4 アップデートのお知らせ",
+      "title_en": "Version 1.4 Update",
+      "body_ja": "遊んでくれてありがとう！1.4 では、こんなことが変わりました。\n\n■ 新しいモード「トライルクス」\n・光の玉を持って、相手のトライラインの向こうへ走るとトライ！\n・浮かんでいる2本の柱の間へシュートするとゴール！\n・攻撃ボタンを短く押すとパス、長押しでシュートです。\n・モード選択から遊べます。\n\n■ Game Center の実績\n・遊ぶと実績が解除されるようになりました。\n・設定の「Game Center」から見られます。\n\n■ 試合の画面\n・試合中の文字を減らして、マークや色で分かるようにしました。\n\nこれからも、よろしくお願いします！",
+      "body_en": "Thanks for playing! Here's what's new in 1.4.\n\n■ New Mode: Try LUX\n- Carry the ball of light over the enemy's try line to score a Try!\n- Shoot it between the floating posts to score a Goal!\n- Tap the attack button to pass, hold it to shoot.\n- Play it from the mode select screen.\n\n■ Game Center Achievements\n- Unlock achievements as you play.\n- See them from Settings > Game Center.\n\n■ Battle Screen\n- Less text during matches: icons and colors now show what's happening.\n\nThanks for playing Echoes of LUX!",
+      "until": "",
+      "since": "1.4",
+      "before": "",
+      "store": false
+    },
+    {
+      "id": "available-1.4",
+      "date": "2026-11-27",
+      "kind": "update",
+      "title_ja": "新しいバージョン 1.4 が出ました",
+      "title_en": "Version 1.4 is out",
+      "body_ja": "新しいバージョン 1.4 が出ました！\n\n新しいモード「トライルクス」と、Game Center の実績が入っています。\n下のボタンから App Store を開いて、アップデートしてください。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度確かめてください。",
+      "body_en": "Version 1.4 is out!\n\nIt brings a new mode, Try LUX, and Game Center achievements.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
+      "until": "",
+      "since": "",
+      "before": "1.4",
+      "store": true
+    },
+    {
       "id": "update-1.3.1",
       "date": "2026-11-24",
       "kind": "update",
@@ -12,19 +38,6 @@
       "since": "1.3.1",
       "before": "",
       "store": false
-    },
-    {
-      "id": "available-1.3.1",
-      "date": "2026-11-24",
-      "kind": "update",
-      "title_ja": "新しいバージョン 1.3.1 が出ました",
-      "title_en": "Version 1.3.1 is out",
-      "body_ja": "新しいバージョン 1.3.1 が出ました！\n\n毎日ごほうびがもらえる、ログインボーナスが入っています。\n下のボタンから App Store を開いて、アップデートしてね。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度見てみてね。",
-      "body_en": "Version 1.3.1 is out!\n\nIt brings a Daily Login Bonus, with a reward every day.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
-      "until": "",
-      "since": "",
-      "before": "1.3.1",
-      "store": true
     },
     {
       "id": "update-1.3",
