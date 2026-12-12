@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "id": "update-1.5",
+      "date": "2026-12-13",
+      "kind": "update",
+      "title_ja": "1.5 アップデートのお知らせ",
+      "title_en": "Version 1.5 Update",
+      "body_ja": "遊んでくれてありがとう！1.5 では、こんなことが変わりました。\n\n■ 新しいキャラ「ロッコ」\n・いたずら花火を山なりに投げる、中距離のキャラです。\n・物かげの敵も、まとめてドカン！\n・星の結晶から出ます。\n\n■ みんなの新しい見た目\n・キャラみんなが、新しい見た目になりました。\n・登場・勝ち・負けの動きが付いて、結果の画面に自分のキャラが出ます。\n\n■ スキンとルミナ\n・ロッコ・ジン・リラの冬のスキンが、ショップに並びました。\n・スキンはルミナで買えます。変わるのは見た目だけです。\n\n■ アカウント\n・設定の「アカウント」から、Apple か Google でログインできます。\n・ログインすると、機種変更しても続きから遊べます。\n\n■ ショップとコイン\n・「今日の品」が毎日 3 つ入れかわります。1 つは無料です。\n・コインは星の結晶からも出て、キャラの強化に使います。\n・色ちがいはなくなりました。買っていた人には、使ったコインを返しています。\n・星の結晶の確率が変わりました。ショップで見られます。\n\nこれからも、よろしくお願いします！",
+      "body_en": "Thanks for playing! Here's what's new in 1.5.\n\n■ New Hero: Rocco\n- A mid-range prankster who lobs fireworks.\n- Hit enemies behind cover and catch groups in the blast!\n- Find him in Star Crystals.\n\n■ A New Look for Everyone\n- Every hero has a fresh new look.\n- Every hero now has entrance, victory and defeat animations, and your hero appears on the results screen.\n\n■ Skins and Lumina\n- Winter skins for Rocco, Zinn and Lyra are now in the Shop.\n- Buy skins with Lumina. Skins only change how heroes look.\n\n■ Accounts\n- Sign in with Apple or Google from Settings > Account.\n- Once signed in, you can continue on a new device.\n\n■ Shop and Coins\n- 3 Daily Deals change every day. One of them is free.\n- Coins now also drop from Star Crystals and are used to level up heroes.\n- Color variants have been removed. If you bought any, the Coins you spent have been returned.\n- Star Crystal odds have changed. You can check them in the Shop.\n\nThanks for playing Echoes of LUX!",
+      "until": "",
+      "since": "1.5",
+      "before": "",
+      "store": false
+    },
+    {
+      "id": "available-1.5",
+      "date": "2026-12-13",
+      "kind": "update",
+      "title_ja": "新しいバージョン 1.5 が出ました",
+      "title_en": "Version 1.5 is out",
+      "body_ja": "新しいバージョン 1.5 が出ました！\n\n新しいキャラ「ロッコ」・冬のスキン・アカウントなどが入っています。\n下のボタンから App Store を開いて、アップデートしてください。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度見てみてください。",
+      "body_en": "Version 1.5 is out!\n\nIt brings a new hero, Rocco, winter skins, accounts and more.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
+      "until": "",
+      "since": "",
+      "before": "1.5",
+      "store": true
+    },
+    {
       "id": "update-1.4",
       "date": "2026-11-27",
       "kind": "update",
@@ -12,19 +38,6 @@
       "since": "1.4",
       "before": "",
       "store": false
-    },
-    {
-      "id": "available-1.4",
-      "date": "2026-11-27",
-      "kind": "update",
-      "title_ja": "新しいバージョン 1.4 が出ました",
-      "title_en": "Version 1.4 is out",
-      "body_ja": "新しいバージョン 1.4 が出ました！\n\n新しいモード「トライルクス」と、Game Center の実績が入っています。\n下のボタンから App Store を開いて、アップデートしてください。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度確かめてください。",
-      "body_en": "Version 1.4 is out!\n\nIt brings a new mode, Try LUX, and Game Center achievements.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
-      "until": "",
-      "since": "",
-      "before": "1.4",
-      "store": true
     },
     {
       "id": "update-1.3.1",
