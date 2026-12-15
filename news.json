@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "id": "update-1.5.2",
+      "date": "2026-12-16",
+      "kind": "update",
+      "title_ja": "1.5.2 アップデートのお知らせ",
+      "title_en": "Version 1.5.2 Update",
+      "body_ja": "遊んでくれてありがとう！1.5.2 では、こんなことが変わりました。\n\n■ 結晶\n・ショップの「ルミナ」で、星の大結晶を買えるようになりました（1つ 20 ルミナ）。中身と確率は、買う前に「確率」で見られます。\n・「輝く結晶」は「金の結晶」になりました。\n・ホームに、星の結晶と金の結晶のボタンが並びました。好きな方を選んで割れます。\n・星の大結晶は、虹色の新しい見た目になりました。金の結晶のボタンから割れます。\n\n■ 結晶ゲージ\n・試合でためるゲージは、1日 400 までになりました（毎日15時にもどります）。\n・ホームの結晶のボタンの下に、今日あといくつためられるかが出ます。\n・ミッションとログインボーナスの分は、上限に入りません。\n・金の結晶のゲージができました。試合でたまり、1日1つまで金の結晶が手に入ります。\n\n■ キャラのグローリーロード\n・ランクが上がるたびに、報酬がもらえるようになりました。\n・ムーンストーンとプルームポイントも増えました。\n\n■ そのほか\n・新しい技を解放できるようになると、光と音で知らせます。\n・アプリを入れなおしたとき、前のアカウントで続きから遊べるようになりました。\n・トライルクスのシュートの飛ぶ遠さを、3分の2にしました。\n・字と表示を、見やすく直しました。\n\nこれからも、よろしくお願いします！",
+      "body_en": "Thanks for playing! Here's what's new in 1.5.2.\n\n■ Crystals\n- You can now buy Grand Star Crystals in the Lumina tab of the Shop (20 Lumina each). Tap \"Odds\" to see their contents and odds before you buy.\n- Shining Crystals are now called Gold Crystals.\n- Star Crystals and Gold Crystals now have their own buttons on the home screen. Pick the one you want to open.\n- Grand Star Crystals have a new rainbow look. Open them from the Gold Crystal button.\n\n■ Crystal Meter\n- You can now fill up to 400 of the meter in matches each day (it resets daily at 06:00 UTC).\n- The home screen shows how much more you can fill today.\n- Missions and login rewards don't count toward the limit.\n- There's a new Gold Crystal meter. It fills in matches and gives you up to one Gold Crystal a day.\n\n■ Hero Glory Roads\n- You now get a reward every time a hero ranks up.\n- They also give more Moonstones and Plume Points.\n\n■ Other changes\n- Light and sound now let you know when a new skill is ready to unlock.\n- If you reinstall the app, you can continue with your previous account.\n- Try LUX shots now fly about two-thirds as far.\n- Text and displays are easier to read.\n\nThanks for playing Echoes of LUX!",
+      "until": "",
+      "since": "1.5.2",
+      "before": "",
+      "store": false
+    },
+    {
+      "id": "available-1.5.2",
+      "date": "2026-12-16",
+      "kind": "update",
+      "title_ja": "新しいバージョン 1.5.2 が出ました",
+      "title_en": "Version 1.5.2 is out",
+      "body_ja": "新しいバージョン 1.5.2 が出ました！\n\n星の大結晶をルミナで買えるようになり、結晶のボタンが2つになりました。キャラのグローリーロードの報酬も増えています。\n下のボタンから App Store を開いて、アップデートしてください。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度見てみてください。",
+      "body_en": "Version 1.5.2 is out!\n\nYou can now buy Grand Star Crystals with Lumina, Star Crystals and Gold Crystals have their own buttons, and Hero Glory Roads give more rewards.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
+      "until": "",
+      "since": "",
+      "before": "1.5.2",
+      "store": true
+    },
+    {
       "id": "update-1.5",
       "date": "2026-12-13",
       "kind": "update",
@@ -12,19 +38,6 @@
       "since": "1.5",
       "before": "",
       "store": false
-    },
-    {
-      "id": "available-1.5",
-      "date": "2026-12-13",
-      "kind": "update",
-      "title_ja": "新しいバージョン 1.5 が出ました",
-      "title_en": "Version 1.5 is out",
-      "body_ja": "新しいバージョン 1.5 が出ました！\n\n新しいキャラ「ロッコ」・冬のスキン・アカウントなどが入っています。\n下のボタンから App Store を開いて、アップデートしてください。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度見てみてください。",
-      "body_en": "Version 1.5 is out!\n\nIt brings a new hero, Rocco, winter skins, accounts and more.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
-      "until": "",
-      "since": "",
-      "before": "1.5",
-      "store": true
     },
     {
       "id": "update-1.4",
