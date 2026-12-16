@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "id": "update-1.5.3",
+      "date": "2026-12-16",
+      "kind": "update",
+      "title_ja": "1.5.3 アップデートのお知らせ",
+      "title_en": "Version 1.5.3 Update",
+      "body_ja": "遊んでくれてありがとう！1.5.3 では、こんなことが変わりました。\n\n■ モード\n・モード選択のカードの右上の「?」で、そのモードの遊び方（勝ち方・マップ・操作）が見られるようになりました。トライルクスのパスとシュートのやり方も、ここで見られます。\n・崩れゆく都は総合グローリー 10、トライルクスは総合グローリー 50 で遊べるようになります。\n・新しいモードが遊べるようになると、ホームのモードの札が光ってお知らせします。\n\n■ 技\n・Lv7 になるまでは、技に「Lv7で解放」と出るようにしました。\n\n■ ショップ\n・星の大結晶の買うボタンを大きくしました。\n・持っていないキャラのスキンは、並ばないようにしました。\n\n■ 結晶\n・結晶から出るプルームポイントを、約 2 割へらしました。\n\n■ そのほか\n・練習で、星が取れない所に降ることがあったのを直しました。\n・字と表示を、見やすく直しました。\n\nこれからも、よろしくお願いします！",
+      "body_en": "Thanks for playing! Here's what's new in 1.5.3.\n\n■ Modes\n- Tap the \"?\" at the top right of a mode card in Select Mode to see how to play that mode: how to win, the map and the controls. It also shows how to pass and shoot in Try LUX.\n- Crumbling City unlocks at 10 Total Glory, and Try LUX at 50 Total Glory.\n- When a new mode unlocks, the mode button on the home screen lights up to let you know.\n\n■ Skills\n- Until a hero reaches Lv7, their skills now show \"Unlocks at Lv7\".\n\n■ Shop\n- The Grand Star Crystal buttons are bigger.\n- Skins are now listed only for heroes you own.\n\n■ Crystals\n- Crystals now give about 20% fewer Plume Points.\n\n■ Other changes\n- Fixed stars in the tutorial sometimes landing where you couldn't reach them.\n- Text and displays are easier to read.\n\nThanks for playing Echoes of LUX!",
+      "until": "",
+      "since": "1.5.3",
+      "before": "",
+      "store": false
+    },
+    {
+      "id": "available-1.5.3",
+      "date": "2026-12-16",
+      "kind": "update",
+      "title_ja": "新しいバージョン 1.5.3 が出ました",
+      "title_en": "Version 1.5.3 is out",
+      "body_ja": "新しいバージョン 1.5.3 が出ました！\n\nモードの「?」で、それぞれのモードの遊び方が見られるようになりました。技は Lv7 まで「Lv7で解放」と出るようになり、ショップの星の大結晶のボタンも大きくなっています。\n下のボタンから App Store を開いて、アップデートしてください。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度見てみてください。",
+      "body_en": "Version 1.5.3 is out!\n\nTap the \"?\" on each mode to see how to play it. Skills now show \"Unlocks at Lv7\" until a hero reaches Lv7, and the Grand Star Crystal buttons in the Shop are bigger.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
+      "until": "",
+      "since": "",
+      "before": "1.5.3",
+      "store": true
+    },
+    {
       "id": "update-1.5.2",
       "date": "2026-12-16",
       "kind": "update",
@@ -12,19 +38,6 @@
       "since": "1.5.2",
       "before": "",
       "store": false
-    },
-    {
-      "id": "available-1.5.2",
-      "date": "2026-12-16",
-      "kind": "update",
-      "title_ja": "新しいバージョン 1.5.2 が出ました",
-      "title_en": "Version 1.5.2 is out",
-      "body_ja": "新しいバージョン 1.5.2 が出ました！\n\n星の大結晶をルミナで買えるようになり、結晶のボタンが2つになりました。キャラのグローリーロードの報酬も増えています。\n下のボタンから App Store を開いて、アップデートしてください。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度見てみてください。",
-      "body_en": "Version 1.5.2 is out!\n\nYou can now buy Grand Star Crystals with Lumina, Star Crystals and Gold Crystals have their own buttons, and Hero Glory Roads give more rewards.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
-      "until": "",
-      "since": "",
-      "before": "1.5.2",
-      "store": true
     },
     {
       "id": "update-1.5",
