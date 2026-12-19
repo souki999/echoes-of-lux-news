@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "id": "update-1.5.4",
+      "date": "2026-12-19",
+      "kind": "update",
+      "title_ja": "1.5.4 アップデートのお知らせ",
+      "title_en": "Version 1.5.4 Update",
+      "body_ja": "遊んでくれてありがとう！1.5.4 では、こんなことが変わりました。\n\n■ 年齢の確認\n・国や地域の決まりで年齢の確認が必要な場合、Apple の機能で年齢の範囲を確かめるようにしました。確かめた年齢の範囲は、その iPhone の中だけで使います。\n・13 歳未満とわかった場合は、統計・ランキング・アカウントを使わないようにしました。ゲームは今までどおり遊べます。\n\n■ プライバシーポリシー\n・「10. 子どもの利用と年齢の確認」を新しくしました。\n\n■ そのほか\n・細かい修正と改善。\n\nこれからも、よろしくお願いします！",
+      "body_en": "Thanks for playing! Here's what's new in 1.5.4.\n\n■ Age check\n- Where local rules require an age check, the game now uses Apple's age range feature to confirm your age range. Your age range is used only on your iPhone.\n- If you're under 13, the game turns off stats, the ranking and accounts. You can keep playing as usual.\n\n■ Privacy Policy\n- We updated section 10, \"Children and age checks\".\n\n■ Other changes\n- Small fixes and improvements.\n\nThanks for playing Echoes of LUX!",
+      "until": "",
+      "since": "1.5.4",
+      "before": "",
+      "store": false
+    },
+    {
+      "id": "available-1.5.4",
+      "date": "2026-12-19",
+      "kind": "update",
+      "title_ja": "新しいバージョン 1.5.4 が出ました",
+      "title_en": "Version 1.5.4 is out",
+      "body_ja": "新しいバージョン 1.5.4 が出ました！\n\n国や地域の決まりに合わせて、年齢の確認を入れました。プライバシーポリシーも新しくなっています。\n下のボタンから App Store を開いて、アップデートしてください。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度見てみてください。",
+      "body_en": "Version 1.5.4 is out!\n\nTo follow the rules in some countries and regions, we added an age check, and our Privacy Policy has been updated.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
+      "until": "",
+      "since": "",
+      "before": "1.5.4",
+      "store": true
+    },
+    {
       "id": "update-1.5.3",
       "date": "2026-12-16",
       "kind": "update",
@@ -12,19 +38,6 @@
       "since": "1.5.3",
       "before": "",
       "store": false
-    },
-    {
-      "id": "available-1.5.3",
-      "date": "2026-12-16",
-      "kind": "update",
-      "title_ja": "新しいバージョン 1.5.3 が出ました",
-      "title_en": "Version 1.5.3 is out",
-      "body_ja": "新しいバージョン 1.5.3 が出ました！\n\nモードの「?」で、それぞれのモードの遊び方が見られるようになりました。技は Lv7 まで「Lv7で解放」と出るようになり、ショップの星の大結晶のボタンも大きくなっています。\n下のボタンから App Store を開いて、アップデートしてください。\n\n※ App Store に届くまで、少し時間がかかることがあります。\n「アップデート」が出ていないときは、しばらくしてから、もう一度見てみてください。",
-      "body_en": "Version 1.5.3 is out!\n\nTap the \"?\" on each mode to see how to play it. Skills now show \"Unlocks at Lv7\" until a hero reaches Lv7, and the Grand Star Crystal buttons in the Shop are bigger.\nTap the button below to update on the App Store.\n\n* It may take a little while to reach the App Store.\nIf you don't see \"Update\" yet, please check again later.",
-      "until": "",
-      "since": "",
-      "before": "1.5.3",
-      "store": true
     },
     {
       "id": "update-1.5.2",
